@@ -1,0 +1,12 @@
+pandas
+numpy
+pyarrow
+lightgbm
+optuna
+joblib
+ta
+torch
+stable-baselines3[extra]
+gymnasium[all]
+ccxt
+matplotlib

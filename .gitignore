@@ -1,0 +1,16 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+tmp_optuna/
+*.db
+data/
+models/
+# разовая интеграция с Telegram, в репозиторий не входит
+trade_bot.py
+
+# служебные файлы прогонов
+src/tmp_*.csv
+tmp_*.csv
